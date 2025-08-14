@@ -1,24 +1,292 @@
-<!-- 
-HTML Template for Missions, delete and replace with mission HTML
--->
 <!DOCTYPE html>
-<html lang="en">
-
+<html lang="es">
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <link rel="stylesheet" href="style.css" />
-  <title>Gnius Club</title>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Playbook — 3º Preparatoria — Misión M19: Solución Asistida por IA (Caza de Bugs)</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700&display=swap">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" integrity="sha512-9usAa10IRO0HhonpyAIVpjrylPvoDwiPUiKdWk5t3PyolY1cOd4DSE0Ga+ri4AuTroPR5aQvXU9xC6qOPnzFeg==" crossorigin="anonymous" referrerpolicy="no-referrer">
 </head>
-
 <body>
-  <h1>
-    Playbook HTML Placeholder Template
-  </h1>
-  <p>
-    Replace with actual playbook code.
-  </p>
+  <header>
+    <h1><span class="book-icon">📋</span> <strong>Playbook Misión M19: Solución Asistida por IA (Caza de Bugs)</strong></h1>
+    <div class="header-widgets">
+      <div class="timer-container">
+        <span id="timer">⏱️ 00:00</span>
+        <button id="startStop">Start</button>
+        <button id="reset">Reset</button>
+      </div>
+      <div class="theme-toggle">
+        <i class="fas fa-sun"></i>
+        <label class="switch">
+          <input type="checkbox" id="theme-toggle-input">
+          <span class="slider round"></span>
+        </label>
+        <i class="fas fa-moon"></i>
+      </div>
+    </div>
+  </header>
+  <div class="main-container">
+    <aside class="activity-list">
+      <h2>Actividades</h2>
+      <ul>
+        <li><a href="#activity-0">📝</a></li>
+        <li><a href="#activity-1">1</a></li>
+        <li><a href="#activity-2">2</a></li>
+        <li><a href="#activity-3">3</a></li>
+        <li><a href="#activity-4">4</a></li>
+        <li><a href="#activity-5">5</a></li>
+      </ul>
+      <div class="sidebar-info">
+        <p>💡 Cada actividad está cuidadosamente diseñada para involucrar a los estudiantes.</p>
+        <p>⏱️ Se proporcionan estimaciones de tiempo para cada actividad para ayudarle a mantener el rumbo.</p>
+      </div>
+    </aside>
+    <main class="content">
+      <div class="progress-bar">
+        <div class="progress"></div>
+      </div>
+      <button id="toggle-dialogues">Mostrar todos los diálogos</button>
+
+      <section class="activity-card" id="activity-0">
+        <h2 class="activity-title">📝 De un Vistazo: Misión M19: Solución Asistida por IA (Caza de Bugs)</h2>
+        <p class="activity-purpose">Resumen de objetivos, secuencia y entregables para la depuración asistida por IA.</p>
+        <div class="overview-table-container">
+          <table>
+            <thead>
+              <tr>
+                <th style="width: 50%;">Objetivos, Secuencia y Entregable</th>
+                <th style="width: 50%;">Materiales Específicos y Preparación Previa</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td>
+                  <h3>Objetivos e “I Can”</h3>
+                  <ul>
+                    <li>Puedo crear un prompt de depuración altamente efectivo para que una IA genere soluciones de código.</li>
+                    <li>Puedo evaluar críticamente la solución propuesta por una IA para un bug, asegurando su corrección y evitando nuevos errores.</li>
+                  </ul>
+                  <h3>Secuencia y tiempos</h3>
+                  <ol>
+                    <li>Saludo Interactivo con IA — 3 min</li>
+                    <li>“I Can” + Desafío — 5–7 min</li>
+                    <li>AI GYM — 10–12 min</li>
+                    <li>Brain Spark — 17–20 min</li>
+                    <li>GNIUS STORM — 5 min</li>
+                  </ol>
+                  <h3>Entregable del Micro-Proyecto</h3>
+                  <ul>
+                    <li>Fragmento de código corregido del bug de la misión anterior.</li>
+                    <li>Prompt de depuración exacto utilizado para generar la solución con IA.</li>
+                    <li>Presentación como un "commit de la solución" en un repositorio, incluyendo una "autopsia del bug".</li>
+                  </ul>
+                </td>
+                <td>
+                  <h3>Criterios de calidad</h3>
+                  <ul>
+                    <li>Claridad y completitud del prompt de depuración (código, error, comportamiento correcto).</li>
+                    <li>Eficacia de la solución generada por IA para resolver el bug.</li>
+                    <li>Justificación técnica de la solución y análisis de la causa raíz del bug.</li>
+                    <li>Ausencia de nuevos bugs introducidos por la solución.</li>
+                  </ul>
+                  <h3>Materiales y preparación</h3>
+                  <ul>
+                    <li>Proyector e internet</li>
+                    <li>LLM (Xolo)</li>
+                    <li>IDE/editor de código (ej. VS Code, Replit)</li>
+                    <li>Sistema de control de versiones (Git/GitHub)</li>
+                    <li>Repositorio con el bug de la misión anterior listo para depurar.</li>
+                    <li>Ejemplo mínimo de prompt de depuración y solución.</li>
+                  </ul>
+                </td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </section>
+
+      <section class="activity-card" id="activity-1">
+        <h2 class="activity-title">Saludo Interactivo con IA</h2>
+        <p class="activity-purpose">Enmarcar el foco en la depuración asistida por IA y activar a Xolo con perfil/intereses.</p>
+        <div class="steps">
+          <article class="step-card">
+            <div class="step-content">
+              <h3 class="step-title">Paso 1 — Bienvenida y foco</h3>
+              <p class="step-instructions">Proyectar Diapositiva 2. Conecta el tema de la depuración con el valor profesional de un director de proyectos de IA.</p>
+            </div>
+            <div class="collapsible">
+              <button type="button" class="collapsible-button">Diálogo Sugerido</button>
+              <div class="collapsible-content">
+                <p class="dialogue assistant">Equipo: hoy abordaremos una de las habilidades más críticas en el desarrollo de software: la depuración. Pero no lo haremos solos. Exploraremos cómo la IA puede ser nuestro aliado más potente en la caza y solución de bugs, transformándonos en "Solucionadores de Problemas Aumentados".</p>
+              </div>
+            </div>
+          </article>
+          <article class="step-card">
+            <div class="step-content">
+              <h3 class="step-title">Paso 2 — Activación con Xolo</h3>
+              <p class="step-instructions">Cada estudiante envía a Xolo: “Hola Xolo, soy [Nombre], perfil [X]; hoy me enfoco en la depuración asistida por IA. Necesito tu guía para crear prompts efectivos y validar soluciones.”</p>
+            </div>
+            <div class="collapsible">
+              <button type="button" class="collapsible-button">Diálogo Sugerido</button>
+              <div class="collapsible-content">
+                <p class="dialogue assistant">Activen a Xolo con su perfil e intereses, y confirmen su enfoque en la depuración. Xolo les dará indicaciones personalizadas para esta misión de caza de bugs.</p>
+              </div>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <section class="activity-card" id="activity-2">
+        <h2 class="activity-title">“I Can Statement” + Desafío</h2>
+        <p class="activity-purpose">Alinear expectativas y presentar el reto práctico de la depuración con IA.</p>
+        <div class="steps">
+          <article class="step-card">
+            <div class="step-content">
+              <h3 class="step-title">Paso 1 — Presenta el reto</h3>
+              <p class="step-instructions">Proyectar Diapositiva 3. Describe el reto: arreglar el bug de la misión anterior usando IA, y la meta observable: un commit con la solución y su justificación.</p>
+            </div>
+            <div class="collapsible">
+              <button type="button" class="collapsible-button">Diálogo Sugerido</button>
+              <div class="collapsible-content">
+                <p class="dialogue assistant">El reto de hoy es transformar el bug que identificaron en la misión anterior en una oportunidad de aprendizaje. Serán "Solucionadores de Problemas Aumentados". Su meta es arreglar ese bug con la ayuda de la IA, y documentar el proceso de manera que demuestre su comprensión y capacidad crítica.</p>
+              </div>
+            </div>
+          </article>
+          <article class="step-card">
+            <div class="step-content">
+              <h3 class="step-title">Paso 2 — Escribe tu “I Can”</h3>
+              <p class="step-instructions">Proyectar Diapositiva 4. Cada estudiante redacta 1 “I Can” alineado al entregable: "Puedo depurar código de manera eficiente utilizando prompts de IA para generar soluciones y evaluar su impacto."</p>
+            </div>
+            <div class="collapsible">
+              <button type="button" class="collapsible-button">Diálogo Sugerido</button>
+              <div class="collapsible-content">
+                <p class="dialogue assistant">Formula tu “Puedo…” en 1 frase que capture el objetivo de hoy. Por ejemplo: “Puedo identificar y corregir bugs en mi código, utilizando la IA para generar soluciones y validarlas críticamente antes de implementarlas.”</p>
+              </div>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <section class="activity-card" id="activity-3">
+        <h2 class="activity-title">AI GYM</h2>
+        <p class="activity-purpose">Formalizar el marco de la depuración asistida por IA y la creación de prompts efectivos.</p>
+        <div class="steps">
+          <article class="step-card">
+            <div class="step-content">
+              <h3 class="step-title">Paso 1 — Marco del día</h3>
+              <p class="step-instructions">Proyectar Diapositiva 5. Introduce el marco de "Depuración Asistida por IA" y la estructura de un "prompt de depuración" efectivo: 1) Código erróneo, 2) Descripción del error, 3) Comportamiento correcto.</p>
+            </div>
+            <div class="collapsible">
+              <button type="button" class="collapsible-button">Diálogo Sugerido</button>
+              <div class="collapsible-content">
+                <p class="dialogue assistant">Hoy, Xolo nos guiará en cómo cerrar el ciclo de depuración usando IA. Un prompt de depuración efectivo no es solo "arregla esto". Debe incluir el fragmento de código erróneo, una descripción precisa del error que observan y, crucialmente, la descripción del comportamiento correcto que esperan. Esto es ingeniería de prompts aplicada a la depuración.</p>
+              </div>
+            </div>
+          </article>
+          <article class="step-card">
+            <div class="step-content">
+              <h3 class="step-title">Paso 2 — Mini-demostración</h3>
+              <p class="step-instructions">Proyectar Diapositiva 6. Construye un ejemplo mínimo: un bug simple, cómo formular el prompt de depuración, y cómo Xolo (o un LLM) podría responder, enfatizando la evaluación crítica de la solución.</p>
+            </div>
+            <div class="collapsible">
+              <button type="button" class="collapsible-button">Diálogo Sugerido</button>
+              <div class="collapsible-content">
+                <p class="dialogue assistant">Observen este ejemplo: un pequeño error de lógica. Así es como formulamos el prompt. La IA nos da una solución. Pero, ¿es la mejor? ¿Introduce nuevos problemas? Siempre evalúen críticamente la solución antes de aplicarla. Pregúntense: ¿Entiendo por qué funciona? ¿Podría haber un efecto secundario?</p>
+              </div>
+            </div>
+          </article>
+          <article class="step-card">
+            <div class="step-content">
+              <h3 class="step-title">Paso 3 — Check rápido</h3>
+              <p class="step-instructions">Proyectar Diapositiva 7. Dos preguntas de verificación: ¿Cuáles son los 3 componentes clave de un prompt de depuración efectivo? ¿Por qué es importante evaluar críticamente la solución de la IA?</p>
+            </div>
+            <div class="collapsible">
+              <button type="button" class="collapsible-button">Diálogo Sugerido</button>
+              <div class="collapsible-content">
+                <p class="dialogue assistant">Pregunta 1: ¿Cuáles son los tres elementos esenciales de un prompt de depuración para la IA? Pregunta 2: ¿Por qué no debemos aplicar ciegamente la solución que nos da la IA?</p>
+              </div>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <section class="activity-card" id="activity-4">
+        <h2 class="activity-title">Brain Spark</h2>
+        <p class="activity-purpose">Producir el entregable tangible: el código corregido y el prompt de depuración, documentado en un commit.</p>
+        <div class="steps">
+          <article class="step-card">
+            <div class="step-content">
+              <h3 class="step-title">Paso 1 — Producción</h3>
+              <p class="step-instructions">Proyectar Diapositiva 8. Tu tarea es arreglar el bug de la misión anterior. Formula tu prompt de depuración y utiliza la IA para generar una solución. Tiempo de trabajo autónomo.</p>
+            </div>
+            <div class="collapsible">
+              <button type="button" class="collapsible-button">Diálogo Sugerido</button>
+              <div class="collapsible-content">
+                <p class="dialogue assistant">N/A</p>
+              </div>
+            </div>
+          </article>
+          <article class="step-card">
+            <div class="step-content">
+              <h3 class="step-title">Paso 2 — Iteración y Evaluación Crítica</h3>
+              <p class="step-instructions">Proyectar Diapositiva 9. Una vez que la IA te dé una solución, evalúala críticamente. ¿Funciona? ¿Es óptima? ¿Introduce nuevos bugs? Itera con la IA si es necesario, refinando el prompt o la solución.</p>
+            </div>
+            <div class="collapsible">
+              <button type="button" class="collapsible-button">Diálogo Sugerido</button>
+              <div class="collapsible-content">
+                <p class="dialogue assistant">Antes de considerar la solución final, valida su eficacia. Prueba el código corregido. Si no funciona, refina tu prompt. Si funciona, pregúntate: ¿Es esta la solución más elegante? ¿Podría haber un caso de borde que no consideré? La IA es un asistente, no un reemplazo de tu juicio.</p>
+              </div>
+            </div>
+          </article>
+          <article class="step-card">
+            <div class="step-content">
+              <h3 class="step-title">Paso 3 — Evidencia de resultado y Autopsia del Bug</h3>
+              <p class="step-instructions">Proyectar Diapositiva 10. Presenta el fragmento de código corregido junto con el prompt de depuración exacto en un "commit de la solución" en tu repositorio. Incluye en el mensaje del commit una "autopsia del bug" explicando su causa raíz y cómo prevenirlo.</p>
+            </div>
+            <div class="collapsible">
+              <button type="button" class="collapsible-button">Diálogo Sugerido</button>
+              <div class="collapsible-content">
+                <p class="dialogue assistant">Entrega tu solución como un commit en tu repositorio. El mensaje del commit debe ser tu "autopsia del bug": explica la causa raíz, cómo lo depuraste con la IA (incluyendo el prompt) y cómo esta experiencia te ayudará a prevenir bugs similares en el futuro. Esto demuestra tu rol como director de proyecto y solucionador aumentado.</p>
+              </div>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <section class="activity-card" id="activity-5">
+        <h2 class="activity-title">GNIUS STORM</h2>
+        <p class="activity-purpose">Showcase breve de soluciones y cierre ejecutivo con reflexión sobre el rol humano en el bucle.</p>
+        <div class="steps">
+          <article class="step-card">
+            <div class="step-content">
+              <h3 class="step-title">Paso 1 — Showcase relámpago</h3>
+              <p class="step-instructions">2–3 personas/equipos muestran su commit y explican brevemente (30–45 s c/u) la decisión clave de depuración, el prompt utilizado y la justificación de la solución de la IA.</p>
+            </div>
+            <div class="collapsible">
+              <button type="button" class="collapsible-button">Diálogo Sugerido</button>
+              <div class="collapsible-content">
+                <p class="dialogue assistant">Enfoca tu presentación en la decisión clave que tomaste al depurar, el prompt que formulaste para la IA y cómo validaste su solución. Queremos ver tu pensamiento crítico en acción.</p>
+              </div>
+            </div>
+          </article>
+          <article class="step-card">
+            <div class="step-content">
+              <h3 class="step-title">Paso 2 — Cierre ejecutivo</h3>
+              <p class="step-instructions">Proyectar Diapositiva 11. Síntesis: 1 aprendizaje clave sobre la depuración asistida por IA, 1 criterio que más impactó su proceso, y 1 siguiente paso aplicable en futuros proyectos.</p>
+            </div>
+            <div class="collapsible">
+              <button type="button" class="collapsible-button">Diálogo Sugerido</button>
+              <div class="collapsible-content">
+                <p class="dialogue assistant">Para cerrar, compartan: ¿Cuál fue el aprendizaje más importante sobre la depuración asistida por IA? ¿Qué criterio de evaluación de la solución de la IA les pareció más crucial? Y, ¿cómo aplicarán esto en su próximo proyecto?</p>
+              </div>
+            </div>
+          </article>
+        </div>
+      </section>
+    </main>
+  </div>
   <script src="script.js"></script>
 </body>
-
 </html>
